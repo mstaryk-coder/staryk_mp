@@ -1,0 +1,160 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+<meta charset="UTF-8">
+<title>Flexbox сторінка</title>
+
+<style>
+body{
+     background-image: url("https://static.vecteezy.com/system/resources/previews/009/165/363/non_2x/dog-paws-watercolor-print-seamless-pattern-on-white-background-vector.jpg"); 
+    background-size: cover;
+    background-repeat: no-repeat;
+    background-position: center;
+    margin:0;
+    font-family:Arial;
+}
+
+header{
+    background:orange;
+    color:white;
+    text-align:center;
+    padding:20px;
+}
+
+nav{
+    background:lightgreen;
+    min-height:50px;
+}
+
+nav ul{
+    margin:0;
+    padding:0;
+}
+
+nav li{
+    list-style:none;
+    float:left;
+    width:120px;
+}
+
+nav a{
+    display:block;
+    line-height:50px;
+    text-decoration:none;
+    color:white;
+    text-align:center;
+}
+
+nav a:hover{
+    background:darkgreen;
+}
+
+.container{
+    display:flex;
+}
+
+.box{
+    flex:1;
+    background-color: FFF7ED;
+    border:1px solid gray;
+    padding:20px;
+    text-align:center;
+}
+
+footer{
+    background:orange;
+    color:white;
+    text-align:center;
+    padding:15px;
+}
+</style>
+</head>
+
+<body>
+
+<header>
+<h1>Мої улюблені породи собак</h1>
+<p>Собаки-друзі з великим серцем</p>
+</header>
+
+<nav>
+<ul>
+<li><a href="index.html">Головна</a></li>
+<li><a href="about.html">Про нас</a></li>
+<li><a href="gallery.html">Галерея</a></li>
+</ul>
+</nav>
+
+
+<p>Ця сторінка присвячена улюбленим породам собак. Тут зібрані різні приклади порід, щоб показати їх різноманітність і особливості. Кожна порода має свої унікальні риси, зовнішність і характер, тому на сторінці можна краще з ними познайомитися. Також тут подано коротку інформацію, яка допомагає зрозуміти, чим відрізняються собаки між собою і які вони в житті.</p>
+
+<div class="container">
+<div class="box">
+<h2>Померанський шпіц</h2>
+<img src="data:image/jpeg;base64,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" width="200">
+<p>Померанський шпіц —це маленька декоративна собака з дуже пухнастою шерстю та схожістю на маленького лисеня. Попри свій невеликий розмір, шпіци мають сміливий і впевнений характер. Вони дуже енергійні, люблять бігати, гратися та бути в центрі уваги. Померанські шпіци сильно прив’язуються до своїх господарів і можуть сумувати без уваги. Також вони дуже кмітливі та швидко навчаються різним командам. Через свою уважність шпіци часто голосно реагують на незнайомі звуки або людей, тому їх вважають хорошими маленькими «охоронцями».
+</p>
+</div>
+
+<div class="box">
+<h2>Лабрадор</h2>
+<img src="https://static.tildacdn.com/tild3762-3233-4733-b166-653665326633/photo.jpg" width="200">
+<p>Лабрадор — одна з найпопулярніших порід у світі. Лабрадори відомі своїм добрим, спокійним і дружелюбним характером. Вони дуже люблять людей, добре ладнають із дітьми та іншими тваринами. Лабрадори розумні й легко піддаються дресируванню, тому часто працюють собаками-поводирями або рятувальниками. Це активні собаки, які люблять довгі прогулянки, плавання та різні ігри. Вони дуже віддані своїй сім’ї та завжди намагаються бути поруч із господарем.</p>
+</div>
+
+<div class="box">
+<h2>Мальтезе</h2>
+<img src="https://petsi.net/images/dogphotos/maltiyskaya%20bolonka.jpg" width="200">
+<p>Мальтезе — маленька декоративна собака з довгою білою шерстю та лагідним характером. Мальтезе дуже ніжні, ласкаві та люблять постійне спілкування з людьми. Вони добре почуваються в квартирі й не потребують надто великих фізичних навантажень, але люблять активні ігри та увагу. Ці собаки дуже віддані господарям і часто ходять за ними по всьому дому. Мальтезе вважаються веселими, грайливими та водночас спокійними домашніми улюбленцями.</p>
+</div>
+</div>
+
+<div class="container">
+<div class="box">
+<h2>Коргі</h2>
+<img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTnGkKDt0EgWr26mFV_FjfAzSJZYzG31KG6VQ&s" width="200">
+<p>Коргі — дуже мила та весела порода собак із короткими лапками та великими вушками. Коргі дуже дружелюбні, активні та люблять бути серед людей. Вони розумні й легко навчаються командам. Попри свій маленький зріст, коргі досить сміливі та енергійні. Вони люблять гратися, гуляти й постійно бути поруч із господарем. Ця порода добре підходить для сімей, адже коргі ласкаві та добре ладнають із дітьми.</p>
+</div>
+
+<div class="box">
+<h2>Німецька вівчарка</h2>
+<img src="https://dogs.com.ua/wp-content/webp-express/webp-images/doc-root/wp-content/uploads/2025/08/14-week-old-german-shepherd-puppy-in-grass.jpg.webp" width="200">
+<p>Німецька вівчарка — сильна, розумна та дуже віддана порода. Німецькі вівчарки часто працюють у поліції, рятувальних службах або як службові собаки, тому що вони швидко навчаються та добре слухають команди. Водночас удома це дуже люблячі й турботливі собаки, які захищають свою сім’ю. Вони активні, потребують прогулянок і занять, а також дуже люблять проводити час із господарем.</p>
+</div>
+
+<div class="box">
+<h2>Золотистий ретривер</h2>
+<img src="https://faunamarket.com/uploads/retr1.jpg?1686569703386" width="200">
+<p>Золотистий ретривер — одна з найдобрішых і найлагідніших порід собак. Ретривери дуже дружелюбні, терплячі та ніжні. Вони обожнюють людей, легко знаходять спільну мову з дітьми та іншими тваринами. Ці собаки дуже грайливі й люблять активні прогулянки. Золотисті ретривери також розумні та легко дресируються, тому їх часто вважають ідеальними сімейними собаками.</p>
+</div>
+</div>
+
+<div class="container">
+<div class="box">
+<h2>Кавалер-кінг-чарльз-спанієль</h2>
+<img src="https://mops.ua/assets/cache/images/91b231d5b2295a575884edeec1b59dd4.webp" width="200">
+<p>Кавалер-кінг-чарльз-спанієль — маленька, дуже мила та ніжна собака з великими очима й довгими вушками. Ця порода відома своїм спокійним і ласкавим характером. Кавалери дуже люблять обійми, увагу та час із людьми. Вони грайливі, але водночас спокійні й добре підходять для життя в квартирі. Ці собаки дуже прив’язуються до своїх господарів і люблять бути поруч із ними.</p>
+</div>
+
+<div class="box">
+<h2>Самоїд</h2>
+<img src="https://zoobonus.ua/storage/breeds/images/big/yzEz05r32ahFSmVLGX7RNfIkceCql0n2QyTKp9cY.jpg" width="200">
+<p>Самоїд — дуже пухнаста й красива порода собак із білосніжною шерстю та “усміхненою” мордочкою. Самоїди добрі, дружелюбні та дуже люблять людей. Вони активні, грайливі та обожнюють прогулянки й рухливі ігри. Ці собаки добре ладнають із дітьми та часто стають справжніми друзями для всієї сім’ї. Самоїди також дуже розумні та люблять увагу й турботу.</p>
+</div>
+
+<div class="box">
+<h2>Бішон фрізе</h2>
+<img src="https://mops.ua/assets/cache/images/34f6d97d8dce5b3d23a68c0ccd253993.webp" width="200">
+<p>Бішон фрізе — маленька декоративна собака з пухнастою кучерявою білою шерстю. Бішони дуже веселі, лагідні та грайливі. Вони люблять спілкування з людьми й не люблять довго залишатися на самоті. Ця порода добре підходить для життя в квартирі, адже собаки невеликі та дуже дружелюбні. Бішон фрізе легко стає улюбленцем сім’ї завдяки своєму доброму характеру та милому вигляду.</p>
+</div>
+</div>
+
+
+<footer>
+<p>Ліцей "Львівський"</p>
+<p>Створено ученицею 10-Б класу(Старик Марта)</p>
+<p> &copy 2026</p>
+</footer>
+
+</body>
+</html>
